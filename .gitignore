@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Pytest
+.pytest_cache/
+.cache
+
+# Reports
+reports/*.html
+reports/*.xml
+
+# Screenshots
+reports/screenshots/*.png
+reports/screenshots/*.jpg
+reports/screenshots/*.jpeg
+
+# But keep the directory structure
+!reports/.gitkeep
+!reports/screenshots/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Appium
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
