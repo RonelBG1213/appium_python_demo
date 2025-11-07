@@ -8,7 +8,7 @@ sys.path.append(str(Path(__file__).parent.parent))
 from conftest import take_screenshot
 
 
-appium_server_url = 'http://localhost:4723'
+appium_server_url = 'http://localhost:4724'
 
 app_path = Path(__file__).parent.parent / 'apps' / 'Android.SauceLabs.Mobile.Sample.app.2.7.1.apk'
 
